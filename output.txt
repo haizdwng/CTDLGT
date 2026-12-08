@@ -1,0 +1,82 @@
+=== TINH HUONG 1: Cung yeu cau, khac vi tri cap phat ===
+First Fit: cap phat A (100 KB) -> THANH CONG tai dia chi 0
+Best Fit : cap phat A (100 KB) -> THANH CONG tai dia chi 0
+First Fit: cap phat B (150 KB) -> THANH CONG tai dia chi 100
+Best Fit : cap phat B (150 KB) -> THANH CONG tai dia chi 100
+First Fit: cap phat C (50 KB) -> THANH CONG tai dia chi 250
+Best Fit : cap phat C (50 KB) -> THANH CONG tai dia chi 250
+First Fit: cap phat D (80 KB) -> THANH CONG tai dia chi 300
+Best Fit : cap phat D (80 KB) -> THANH CONG tai dia chi 300
+First Fit: cap phat E (70 KB) -> THANH CONG tai dia chi 380
+Best Fit : cap phat E (70 KB) -> THANH CONG tai dia chi 380
+First Fit: cap phat F (50 KB) -> THANH CONG tai dia chi 450
+Best Fit : cap phat F (50 KB) -> THANH CONG tai dia chi 450
+First Fit: thu hoi B -> THANH CONG
+Best Fit : thu hoi B -> THANH CONG
+First Fit: thu hoi D -> THANH CONG
+Best Fit : thu hoi D -> THANH CONG
+First Fit: thu hoi F -> THANH CONG
+Best Fit : thu hoi F -> THANH CONG
+
+FIRST FIT:
+  Danh sach khoi trong: [100, 250)=150 KB [300, 380)=80 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB 
+  Tong bo nho trong: 280 KB | Khoi trong lon nhat: 150 KB | So khoi trong: 3 | Phan manh ngoai: 46.43%
+
+BEST FIT:
+  Danh sach khoi trong: [100, 250)=150 KB [300, 380)=80 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB 
+  Tong bo nho trong: 280 KB | Khoi trong lon nhat: 150 KB | So khoi trong: 3 | Phan manh ngoai: 46.43%
+
+Cap phat X = 70 KB:
+First Fit: cap phat X (70 KB) -> THANH CONG tai dia chi 100
+Best Fit : cap phat X (70 KB) -> THANH CONG tai dia chi 300
+
+FIRST FIT:
+  Danh sach khoi trong: [170, 250)=80 KB [300, 380)=80 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB X@100:70 KB 
+  Tong bo nho trong: 210 KB | Khoi trong lon nhat: 80 KB | So khoi trong: 3 | Phan manh ngoai: 61.90%
+
+BEST FIT:
+  Danh sach khoi trong: [100, 250)=150 KB [370, 380)=10 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB X@300:70 KB 
+  Tong bo nho trong: 210 KB | Khoi trong lon nhat: 150 KB | So khoi trong: 3 | Phan manh ngoai: 28.57%
+
+Cap phat Y = 140 KB:
+First Fit: cap phat Y (140 KB) -> THAT BAI: Khong co khoi trong lien tuc du lon (phan manh ngoai)
+Best Fit : cap phat Y (140 KB) -> THANH CONG tai dia chi 100
+
+FIRST FIT:
+  Danh sach khoi trong: [170, 250)=80 KB [300, 380)=80 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB X@100:70 KB 
+  Tong bo nho trong: 210 KB | Khoi trong lon nhat: 80 KB | So khoi trong: 3 | Phan manh ngoai: 61.90%
+
+BEST FIT:
+  Danh sach khoi trong: [240, 250)=10 KB [370, 380)=10 KB [450, 500)=50 KB 
+  Da cap phat: A@0:100 KB C@250:50 KB E@380:70 KB X@300:70 KB Y@100:140 KB 
+  Tong bo nho trong: 70 KB | Khoi trong lon nhat: 50 KB | So khoi trong: 3 | Phan manh ngoai: 28.57%
+
+=== TINH HUONG 2: Gop cac khoi trong ke nhau ===
+Da khoi tao lai bo nho 200 KB cho ca hai thuat toan.
+First Fit: cap phat P (40 KB) -> THANH CONG tai dia chi 0
+Best Fit : cap phat P (40 KB) -> THANH CONG tai dia chi 0
+First Fit: cap phat Q (50 KB) -> THANH CONG tai dia chi 40
+Best Fit : cap phat Q (50 KB) -> THANH CONG tai dia chi 40
+First Fit: cap phat R (30 KB) -> THANH CONG tai dia chi 90
+Best Fit : cap phat R (30 KB) -> THANH CONG tai dia chi 90
+First Fit: thu hoi Q -> THANH CONG
+Best Fit : thu hoi Q -> THANH CONG
+First Fit: thu hoi P -> THANH CONG
+Best Fit : thu hoi P -> THANH CONG
+First Fit: thu hoi R -> THANH CONG
+Best Fit : thu hoi R -> THANH CONG
+
+FIRST FIT:
+  Danh sach khoi trong: [0, 200)=200 KB 
+  Da cap phat: (rong)
+  Tong bo nho trong: 200 KB | Khoi trong lon nhat: 200 KB | So khoi trong: 1 | Phan manh ngoai: 0.00%
+
+BEST FIT:
+  Danh sach khoi trong: [0, 200)=200 KB 
+  Da cap phat: (rong)
+  Tong bo nho trong: 200 KB | Khoi trong lon nhat: 200 KB | So khoi trong: 1 | Phan manh ngoai: 0.00%
